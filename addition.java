@@ -14,6 +14,7 @@ class addition{
             a = a + arr[i];
         }
         System.out.println("Sum = "+a);
+        System.out.println("Git Hub is called just ");
         ou.close();
     }
 }
